@@ -1,5 +1,10 @@
 # uvos
 
+[![Open the live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://uvos-sun.streamlit.app)
+
+**Try it in your browser, nothing to install:** https://uvos-sun.streamlit.app  
+The live demo works without an API key: real UV data, burn-time math and session tracking. Only the Claude advisory is switched off there.
+
 A Linux-desktop-styled sun exposure monitor, powered by real, live UV Index
 data from ARPANSA (Australia's radiation protection agency) -- not a
 simulation. Tracks your unprotected burn-time budget for your actual skin
